@@ -1,0 +1,22 @@
+dotnet new webapi -n Play.Catalog.Service
+dotnet run --launch-profile https
+
+dotnet dev-certs https --trust
+
+dotnet add package MongoDB.Driver
+
+docker run -d --rm --name mongo -p 27017:27017 -v mongodbdata:/data/db mongo
+docker ps
+
+dotnet nuget add source "/Users/Anuj/Downloads/My Projects/Microservices/Play/packages" --name PlayEconomy
+
+dotnet nuget remove source PlayEconomy
+
+dotnet add package Play.Common
+
+dotnet nuget list source
+
+dotnet nuget locals all --clear
+
+dotnet add reference ../Play.Catalog.Contracts/Play.Catalog.Contracts.csproj
+

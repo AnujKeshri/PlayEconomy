@@ -1,0 +1,7 @@
+create docker file
+
+docket ps
+
+docker stop mongo
+
+docker-compose up -d

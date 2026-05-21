@@ -1,0 +1,18 @@
+dotnet new webapi -n Play.Inventory.Service
+
+dotnet add package Play.Common
+
+
+dotnet nuget add source "/Users/Anuj/Downloads/My Projects/Microservices/Play/packages" --name PlayEconomy
+
+dotnet nuget remove source PlayEconomy
+
+dotnet add package Play.Common
+
+dotnet nuget list source
+
+dotnet nuget locals all --clear
+
+dotnet add package Microsoft.Extensions.Http.Polly
+
+dotnet add package Play.Catalog.Contracts

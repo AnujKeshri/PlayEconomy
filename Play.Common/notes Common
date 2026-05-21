@@ -1,0 +1,17 @@
+dotnet new classlib -n Play.Common
+
+dotnet add package Microsoft.Extensions.Configuration
+dotnet add package Microsoft.Extensions.Configuration.Binder
+dotnet add package Microsoft.Extensions.DependencyInjection 
+dotnet add package Microsoft.Extensions.Options
+
+//for Mac
+dotnet pack -c Release -p:PackageVersion=1.0.1 -o ../packages
+
+//window
+dotnet pack -o ..\..\..\packages\
+
+cd "/Users/Anuj/Downloads/My Projects/Microservices/Play/PLAY.COMMON/src/Play.Common"
+
+dotnet add package MassTransit --version 8.2.3
+dotnet add package MassTransit.RabbitMQ --version 8.2.3
